@@ -1,0 +1,15 @@
+[
+  { "name": "Running Shoes", "price": 80, "category": "Sports", "description": "Breathable running shoes", "rating": 4.5 },
+  { "name": "Laptop Backpack", "price": 50, "category": "Accessories", "description": "Waterproof backpack", "rating": 4.2 },
+  { "name": "Wireless Earbuds", "price": 65, "category": "Audio", "description": "Noise-isolating true wireless earbuds", "rating": 4.3 },
+  { "name": "Smartwatch", "price": 120, "category": "Wearables", "description": "Fitness tracking smartwatch with GPS", "rating": 4.4 },
+  { "name": "Gaming Mouse", "price": 35, "category": "Accessories", "description": "Ergonomic mouse with adjustable DPI", "rating": 4.1 },
+  { "name": "Mechanical Keyboard", "price": 85, "category": "Accessories", "description": "RGB hot-swappable mechanical keyboard", "rating": 4.6 },
+  { "name": "4K Monitor", "price": 320, "category": "Electronics", "description": "27-inch 4K UHD IPS monitor", "rating": 4.7 },
+  { "name": "Portable SSD 1TB", "price": 95, "category": "Storage", "description": "High-speed USB-C NVMe SSD", "rating": 4.8 },
+  { "name": "Action Camera", "price": 180, "category": "Cameras", "description": "4K action cam with stabilization", "rating": 4.2 },
+  { "name": "Electric Kettle", "price": 28, "category": "Home", "description": "1.7L stainless steel fast-boil kettle", "rating": 4.0 }
+]
+
+
+

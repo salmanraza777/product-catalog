@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "category": "Accessories",
+    "description": "Ergonomic 2.4GHz wireless mouse with adjustable DPI and silent clicks.",
+    "rating": 4.3
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 59.99,
+    "category": "Accessories",
+    "description": "Compact 87-key mechanical keyboard with hot-swappable switches and RGB.",
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "name": "USB-C Hub 8-in-1",
+    "price": 39.99,
+    "category": "Adapters",
+    "description": "Multiport USB-C hub with HDMI 4K, PD 100W, Ethernet, and SD/TF readers.",
+    "rating": 4.4
+  },
+  {
+    "id": 4,
+    "name": "Noise-Cancelling Headphones",
+    "price": 129.99,
+    "category": "Audio",
+    "description": "Over-ear Bluetooth headphones with hybrid ANC and 40-hour battery life.",
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "name": "4K Webcam",
+    "price": 79.99,
+    "category": "Cameras",
+    "description": "Ultra HD webcam with autofocus, dual mics, and privacy shutter.",
+    "rating": 4.2
+  },
+  {
+    "id": 6,
+    "name": "Portable SSD 1TB",
+    "price": 89.99,
+    "category": "Storage",
+    "description": "High-speed NVMe portable SSD with USB 3.2 Gen 2 and aluminum enclosure.",
+    "rating": 4.8
+  },
+  {
+    "id": 7,
+    "name": "Smart LED Light Strip",
+    "price": 24.99,
+    "category": "Smart Home",
+    "description": "16.4ft RGBIC light strip with app control, scenes, and music sync.",
+    "rating": 4.1
+  },
+  {
+    "id": 8,
+    "name": "1080p Projector",
+    "price": 149.99,
+    "category": "Entertainment",
+    "description": "Full HD projector with 300" screen support and dual-band Wi‑Fi.",
+    "rating": 4.0
+  },
+  {
+    "id": 9,
+    "name": "Fitness Tracker",
+    "price": 49.99,
+    "category": "Wearables",
+    "description": "Waterproof fitness band with heart rate, SpO2, and 10-day battery.",
+    "rating": 4.3
+  },
+  {
+    "id": 10,
+    "name": "Bluetooth Speaker",
+    "price": 34.99,
+    "category": "Audio",
+    "description": "Portable speaker with deep bass, IPX7 waterproof, and 12-hour playtime.",
+    "rating": 4.5
+  }
+]
+
+
+
